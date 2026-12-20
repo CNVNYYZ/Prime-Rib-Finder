@@ -1,0 +1,50 @@
+name: Prime Rib Flyer Scan
+
+on:
+  schedule:
+    # Daily at 8:00 AM EST (13:00 UTC)
+    - cron: "0 13 * * *"
+  workflow_dispatch:
+    inputs:
+      postal_code:
+        description: "Postal code to scan"
+        required: false
+        default: "M2N 5S2"
+      target_price:
+        description: "Alert threshold ($/lb)"
+        required: false
+        default: "10.99"
+      schedule_mode:
+        description: "Scan cadence note (daily or weekly_thursday)"
+        required: false
+        default: "daily"
+
+permissions:
+  contents: write
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: Run scan and export JSON
+        env:
+          POSTAL_CODE: ${{ inputs.postal_code || 'M2N 5S2' }}
+          TARGET_PRICE: ${{ inputs.target_price || '10.99' }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python export_deals.py
+
+      - name: Commit updated DB and deals.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add prime_rib_prices.db docs/deals.json
+          git commit -m "Daily prime rib scan (${{ inputs.schedule_mode || 'daily' }})" || exit 0
+          git push
