@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Prime Rib Roast Tracker</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 720px; margin: 0 auto; padding: 16px; background: #f7f7f8; color: #18181b; }
+    .controls { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0 18px; }
+    input, button { padding: 10px 12px; border-radius: 8px; border: 1px solid #d4d4d8; font-size: 15px; }
+    button { background: #18181b; color: #fff; border: none; cursor: pointer; }
+    .card { background: #fff; border: 1px solid #e4e4e7; border-radius: 12px; padding: 14px; margin-bottom: 10px; display: flex; gap: 12px; align-items: center; }
+    .price { font-size: 20px; font-weight: 700; }
+    .meta { font-size: 13px; color: #52525b; margin-top: 4px; }
+    img { width: 72px; height: 72px; object-fit: contain; border-radius: 8px; background: #fafafa; }
+    .muted { color: #71717a; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <h1>Prime Rib Roast Tracker</h1>
+  <p class="muted" id="status">Loading latest scan...</p>
+
+  <div class="controls">
+    <input id="maxPrice" type="number" step="0.5" placeholder="Max $/lb" />
+    <input id="storeFilter" type="text" placeholder="Filter store or cut" />
+    <button type="button" id="resetBtn">Reset</button>
+  </div>
+
+  <div id="list"></div>
+
+  <script>
+    let data = { deals: [] };
+
+    async function load() {
+      const res = await fetch("./deals.json?t=" + Date.now());
+      data = await res.json();
+      document.getElementById("maxPrice").value = data.target_price ?? "";
+      const updated = data.updated_at ? new Date(data.updated_at).toLocaleString() : "unknown";
+      document.getElementById("status").textContent =
+        `Postal: ${data.postal_code || "—"} · Updated: ${updated}`;
+      render();
+    }
+
+    function render() {
+      const maxP = parseFloat(document.getElementById("maxPrice").value);
+      const q = document.getElementById("storeFilter").value.trim().toLowerCase();
+      const list = document.getElementById("list");
+
+      const filtered = (data.deals || []).filter(d => {
+        if (!Number.isNaN(maxP) && d.price_per_lb > maxP) return false;
+        if (q && !(`${d.store} ${d.item} ${d.source}`.toLowerCase().includes(q))) return false;
+        return true;
+      });
+
+      if (!filtered.length) {
+        list.innerHTML = `<p class="muted">No deals match your filters.</p>`;
+        return;
+      }
+
+      list.innerHTML = filtered.map(d => `
+        <div class="card">
+          ${d.image ? `<img src="${d.image}" alt="" />` : ""}
+          <div>
+            <div class="price">$${Number(d.price_per_lb).toFixed(2)}/lb · ${d.store}</div>
+            <div>${d.item}</div>
+            <div class="meta">${d.badge || ""} · Listed $${Number(d.raw_price).toFixed(2)}${d.raw_unit || ""} · ${d.source} · Ends ${d.valid_to || "—"}</div>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    document.getElementById("maxPrice").addEventListener("input", render);
+    document.getElementById("storeFilter").addEventListener("input", render);
+    document.getElementById("resetBtn").addEventListener("click", () => {
+      document.getElementById("maxPrice").value = "";
+      document.getElementById("storeFilter").value = "";
+      render();
+    });
+
+    load();
+  </script>
+</body>
+</html>
