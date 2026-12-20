@@ -2,6 +2,7 @@ import re
 import sqlite3
 from datetime import datetime, timedelta
 from typing import Dict, List, Optional
+from urllib.parse import quote_plus
 import requests
 from bs4 import BeautifulSoup
 
@@ -12,6 +13,7 @@ EXCLUDE_KEYWORDS = [
     "chips", "kettle", "seasoning", "rub", "burger", "pie",
     "dog", "cat", "soup", "broth", "gravy", "sandwich", "deli", "sliced"
 ]
+
 
 def normalize_to_per_lb(price: float, unit_text: str, item_name: str = "") -> Optional[float]:
     unit = (unit_text or "").lower().strip()
@@ -103,17 +105,23 @@ def is_valid_roast(name: str) -> bool:
 
 
 def fetch_flipp_flyers(postal_code: str, query: str = "prime rib roast") -> List[Dict]:
+    clean_postal = postal_code.replace(" ", "").upper()
     url = "https://backflipp.wishabi.com/flipp/items/search"
     params = {
         "locale": "en-ca",
-        "postal_code": postal_code.replace(" ", "").upper(),
+        "postal_code": clean_postal,
         "q": query
     }
-    resp = requests.get(url, params=params, headers={"User-Agent": "Mozilla/5.0"}, timeout=10)
-    resp.raise_for_status()
+    try:
+        resp = requests.get(url, params=params, headers={"User-Agent": "Mozilla/5.0"}, timeout=10)
+        resp.raise_for_status()
+        items = resp.json().get("items", [])
+    except Exception as exc:
+        print(f"Flipp fetch warning ({query}): {exc}")
+        return []
 
     results = []
-    for item in resp.json().get("items", []):
+    for item in items:
         name = item.get("name", "")
         raw_price = item.get("current_price")
         if raw_price is None or not is_valid_roast(name):
@@ -121,6 +129,20 @@ def fetch_flipp_flyers(postal_code: str, query: str = "prime rib roast") -> List
 
         unit = item.get("post_price_text", "")
         ppl = normalize_to_per_lb(float(raw_price), unit, name)
+
+        flyer_id = item.get("flyer_id")
+        item_id = item.get("id")
+        direct_url = item.get("url") or item.get("deep_link")
+
+        if direct_url:
+            deal_url = direct_url
+        elif flyer_id and item_id:
+            deal_url = f"https://flipp.com/en-ca/flyer/{flyer_id}?postal_code={clean_postal}&item_id={item_id}"
+        elif flyer_id:
+            deal_url = f"https://flipp.com/en-ca/flyer/{flyer_id}?postal_code={clean_postal}"
+        else:
+            deal_url = f"https://flipp.com/en-ca/search?q={quote_plus(name)}&postal_code={clean_postal}"
+
         if ppl:
             results.append({
                 "source": "Weekly Flyer",
@@ -130,7 +152,8 @@ def fetch_flipp_flyers(postal_code: str, query: str = "prime rib roast") -> List
                 "raw_unit": unit,
                 "price_per_lb": ppl,
                 "valid_to": (item.get("valid_to") or "")[:10],
-                "image": item.get("cutout_image_url", "")
+                "image": item.get("cutout_image_url", ""),
+                "url": deal_url
             })
     return results
 
@@ -159,7 +182,8 @@ def fetch_butcher_and_wholesale_pages(urls: List[Dict[str, str]]) -> List[Dict]:
                                 "raw_unit": unit,
                                 "price_per_lb": ppl,
                                 "valid_to": "Check site",
-                                "image": ""
+                                "image": "",
+                                "url": site["url"]
                             })
         except requests.RequestException:
             continue
