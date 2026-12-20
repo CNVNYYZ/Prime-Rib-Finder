@@ -11,7 +11,9 @@
     button { background: #18181b; color: #fff; border: none; cursor: pointer; }
     .card { background: #fff; border: 1px solid #e4e4e7; border-radius: 12px; padding: 14px; margin-bottom: 10px; display: flex; gap: 12px; align-items: center; }
     .price { font-size: 20px; font-weight: 700; }
-    .meta { font-size: 13px; color: #52525b; margin-top: 4px; }
+    .meta { font-size: 13px; color: #52525b; margin-top: 4px; line-height: 1.4; }
+    .meta a { color: #2563eb; font-weight: 600; text-decoration: none; }
+    .meta a:hover { text-decoration: underline; }
     img { width: 72px; height: 72px; object-fit: contain; border-radius: 8px; background: #fafafa; }
     .muted { color: #71717a; font-size: 13px; }
   </style>
@@ -23,7 +25,7 @@
   <div class="controls">
     <input id="maxPrice" type="number" step="0.5" placeholder="Max $/lb" />
     <input id="storeFilter" type="text" placeholder="Filter store or cut" />
-    <button type="button" id="resetBtn">Reset</button>
+    <button type="button" id="resetBtn">Show All</button>
   </div>
 
   <div id="list"></div>
@@ -32,13 +34,19 @@
     let data = { deals: [] };
 
     async function load() {
-      const res = await fetch("./deals.json?t=" + Date.now());
-      data = await res.json();
-      document.getElementById("maxPrice").value = data.target_price ?? "";
-      const updated = data.updated_at ? new Date(data.updated_at).toLocaleString() : "unknown";
-      document.getElementById("status").textContent =
-        `Postal: ${data.postal_code || "—"} · Updated: ${updated}`;
-      render();
+      try {
+        const res = await fetch("./deals.json?t=" + Date.now());
+        if (!res.ok) throw new Error("deals.json not found yet");
+        data = await res.json();
+        document.getElementById("maxPrice").value = data.target_price ?? "";
+        const updated = data.updated_at ? new Date(data.updated_at).toLocaleString() : "unknown";
+        document.getElementById("status").textContent =
+          `Postal: ${data.postal_code || "—"} · Updated: ${updated}`;
+        render();
+      } catch (err) {
+        document.getElementById("status").textContent =
+          "Waiting for first scan — run the GitHub Action workflow to populate deals.json.";
+      }
     }
 
     function render() {
@@ -53,7 +61,7 @@
       });
 
       if (!filtered.length) {
-        list.innerHTML = `<p class="muted">No deals match your filters.</p>`;
+        list.innerHTML = `<p class="muted">No deals match your filters (click "Show All" to clear the max $/lb cap).</p>`;
         return;
       }
 
@@ -63,7 +71,10 @@
           <div>
             <div class="price">$${Number(d.price_per_lb).toFixed(2)}/lb · ${d.store}</div>
             <div>${d.item}</div>
-            <div class="meta">${d.badge || ""} · Listed $${Number(d.raw_price).toFixed(2)}${d.raw_unit || ""} · ${d.source} · Ends ${d.valid_to || "—"}</div>
+            <div class="meta">
+              ${d.badge || ""} · Listed $${Number(d.raw_price).toFixed(2)}${d.raw_unit || ""} · ${d.source} · Ends ${d.valid_to || "—"}
+              ${d.url ? ` · <a href="${d.url}" target="_blank" rel="noopener noreferrer">View Deal ↗</a>` : ""}
+            </div>
           </div>
         </div>
       `).join("");
