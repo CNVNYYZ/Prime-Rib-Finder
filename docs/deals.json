@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T05:00:21.690192+00:00",
-  "postal_code": "m1w 2z1",
+  "updated_at": "2026-12-20T13:41:16.402986+00:00",
+  "postal_code": "M2N 5S2",
   "target_price": 10.99,
   "deals": [
     {
@@ -12,7 +12,7 @@
       "price_per_lb": 3.99,
       "valid_to": "2026-12-25",
       "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8281485?postal_code=M1W2Z1&item_id=1061451703",
+      "url": "https://flipp.com/en-ca/flyer/8281485?postal_code=M2N5S2&item_id=1061451703",
       "badge": "\ud83d\udd25 ALL-TIME LOW"
     },
     {
@@ -24,7 +24,7 @@
       "price_per_lb": 4.99,
       "valid_to": "2026-12-25",
       "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8278452?postal_code=M1W2Z1&item_id=1061082575",
+      "url": "https://flipp.com/en-ca/flyer/8278452?postal_code=M2N5S2&item_id=1061082575",
       "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $16.97/lb)"
     },
     {
@@ -36,19 +36,7 @@
       "price_per_lb": 5.5,
       "valid_to": "2026-12-25",
       "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8277848?postal_code=M1W2Z1&item_id=1060984694",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $16.97/lb)"
-    },
-    {
-      "source": "Weekly Flyer",
-      "store": "Zehrs",
-      "item": "CAP OFF BEEF RIB ROAST",
-      "raw_price": 8.88,
-      "raw_unit": "lb $19.58/kg",
-      "price_per_lb": 8.88,
-      "valid_to": "2026-12-25",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8277651?postal_code=M1W2Z1&item_id=1061032329",
+      "url": "https://flipp.com/en-ca/flyer/8277840?postal_code=M2N5S2&item_id=1060985332",
       "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $16.97/lb)"
     },
     {
@@ -60,7 +48,7 @@
       "price_per_lb": 9.88,
       "valid_to": "2026-12-25",
       "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8277848?postal_code=M1W2Z1&item_id=1062414504",
+      "url": "https://flipp.com/en-ca/flyer/8277840?postal_code=M2N5S2&item_id=1062417736",
       "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $16.97/lb)"
     },
     {
@@ -72,8 +60,8 @@
       "price_per_lb": 10.77,
       "valid_to": "2026-12-25",
       "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8268545?postal_code=M1W2Z1&item_id=1060586836",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $16.97/lb)"
+      "url": "https://flipp.com/en-ca/flyer/8268545?postal_code=M2N5S2&item_id=1060586836",
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $16.79/lb)"
     },
     {
       "source": "Weekly Flyer",
@@ -84,7 +72,7 @@
       "price_per_lb": 10.88,
       "valid_to": "2026-12-26",
       "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8279523?postal_code=M1W2Z1&item_id=1061284027",
+      "url": "https://flipp.com/en-ca/flyer/8279490?postal_code=M2N5S2&item_id=1061243477",
       "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $16.97/lb)"
     },
     {
@@ -96,8 +84,20 @@
       "price_per_lb": 11.88,
       "valid_to": "2026-12-26",
       "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8279523?postal_code=M1W2Z1&item_id=1061249901",
+      "url": "https://flipp.com/en-ca/flyer/8279490?postal_code=M2N5S2&item_id=1061249879",
       "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $16.97/lb)"
+    },
+    {
+      "source": "Weekly Flyer",
+      "store": "Yuan Ming Supermarket",
+      "item": "Fresh Bone-in Beef Rib Roast Steak",
+      "raw_price": 11.99,
+      "raw_unit": "lb",
+      "price_per_lb": 11.99,
+      "valid_to": "2026-12-25",
+      "image": "",
+      "url": "https://flipp.com/en-ca/flyer/8287309?postal_code=M2N5S2&item_id=1062204753",
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $16.79/lb)"
     },
     {
       "source": "Weekly Flyer",
@@ -108,20 +108,8 @@
       "price_per_lb": 13.99,
       "valid_to": "2026-12-25",
       "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8278452?postal_code=M1W2Z1&item_id=1061088479",
+      "url": "https://flipp.com/en-ca/flyer/8278452?postal_code=M2N5S2&item_id=1061088479",
       "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $16.97/lb)"
-    },
-    {
-      "source": "Weekly Flyer",
-      "store": "Sal's Grocery",
-      "item": "RIB EYE ROAST & STEAK",
-      "raw_price": 14.49,
-      "raw_unit": "/lb",
-      "price_per_lb": 14.49,
-      "valid_to": "2026-12-25",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8287324?postal_code=M1W2Z1&item_id=1062206242",
-      "badge": "Standard (90d low: $3.99/lb)"
     },
     {
       "source": "Weekly Flyer",
@@ -132,7 +120,19 @@
       "price_per_lb": 14.49,
       "valid_to": "2026-12-25",
       "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8285606?postal_code=M1W2Z1&item_id=1062011993",
+      "url": "https://flipp.com/en-ca/flyer/8285606?postal_code=M2N5S2&item_id=1062011993",
+      "badge": "Standard (90d low: $3.99/lb)"
+    },
+    {
+      "source": "Weekly Flyer",
+      "store": "Starsky",
+      "item": "Fresh Beef Prime Rib Roast",
+      "raw_price": 16.99,
+      "raw_unit": "lb",
+      "price_per_lb": 16.99,
+      "valid_to": "2026-12-31",
+      "image": "",
+      "url": "https://flipp.com/en-ca/flyer/8283014?postal_code=M2N5S2&item_id=1061704146",
       "badge": "Standard (90d low: $3.99/lb)"
     },
     {
@@ -144,7 +144,7 @@
       "price_per_lb": 18.99,
       "valid_to": "2026-12-25",
       "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8281204?postal_code=M1W2Z1&item_id=1061438593",
+      "url": "https://flipp.com/en-ca/flyer/8281204?postal_code=M2N5S2&item_id=1061438593",
       "badge": "Standard (90d low: $3.99/lb)"
     },
     {
@@ -156,7 +156,7 @@
       "price_per_lb": 19.99,
       "valid_to": "2026-12-25",
       "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8267787?postal_code=M1W2Z1&item_id=1060397008",
+      "url": "https://flipp.com/en-ca/flyer/8267787?postal_code=M2N5S2&item_id=1060397008",
       "badge": "Standard (90d low: $3.99/lb)"
     },
     {
@@ -168,7 +168,7 @@
       "price_per_lb": 19.99,
       "valid_to": "2026-12-25",
       "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8278452?postal_code=M1W2Z1&item_id=1061082546",
+      "url": "https://flipp.com/en-ca/flyer/8278452?postal_code=M2N5S2&item_id=1061082546",
       "badge": "Standard (90d low: $3.99/lb)"
     },
     {
@@ -180,7 +180,7 @@
       "price_per_lb": 19.99,
       "valid_to": "2026-12-25",
       "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8278256?postal_code=M1W2Z1&item_id=1060991047",
+      "url": "https://flipp.com/en-ca/flyer/8278256?postal_code=M2N5S2&item_id=1060991047",
       "badge": "Standard (90d low: $3.99/lb)"
     },
     {
@@ -192,7 +192,7 @@
       "price_per_lb": 19.99,
       "valid_to": "2026-12-25",
       "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8269485?postal_code=M1W2Z1&item_id=1060439897",
+      "url": "https://flipp.com/en-ca/flyer/8269485?postal_code=M2N5S2&item_id=1060439897",
       "badge": "Standard (90d low: $3.99/lb)"
     },
     {
@@ -204,19 +204,7 @@
       "price_per_lb": 19.99,
       "valid_to": "2026-12-25",
       "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8269483?postal_code=M1W2Z1&item_id=1060439428",
-      "badge": "Standard (90d low: $3.99/lb)"
-    },
-    {
-      "source": "Weekly Flyer",
-      "store": "Zehrs",
-      "item": "PC\u00ae CERTIFIED ANGUS BEEF CAP OFF BEEF RIB ROAST",
-      "raw_price": 19.99,
-      "raw_unit": "lb $44.07/kg",
-      "price_per_lb": 19.99,
-      "valid_to": "2026-12-25",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8277651?postal_code=M1W2Z1&item_id=1061032735",
+      "url": "https://flipp.com/en-ca/flyer/8269483?postal_code=M2N5S2&item_id=1060439428",
       "badge": "Standard (90d low: $3.99/lb)"
     },
     {
@@ -228,7 +216,7 @@
       "price_per_lb": 19.99,
       "valid_to": "2026-12-25",
       "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8278171?postal_code=M1W2Z1&item_id=1061015085",
+      "url": "https://flipp.com/en-ca/flyer/8278171?postal_code=M2N5S2&item_id=1061015085",
       "badge": "Standard (90d low: $3.99/lb)"
     },
     {
@@ -240,7 +228,7 @@
       "price_per_lb": 21.99,
       "valid_to": "2026-12-25",
       "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8267639?postal_code=M1W2Z1&item_id=1060187694",
+      "url": "https://flipp.com/en-ca/flyer/8267639?postal_code=M2N5S2&item_id=1060187694",
       "badge": "Standard (90d low: $3.99/lb)"
     },
     {
@@ -252,7 +240,7 @@
       "price_per_lb": 22.68,
       "valid_to": "2026-12-25",
       "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8228009?postal_code=M1W2Z1&item_id=1054143277",
+      "url": "https://flipp.com/en-ca/flyer/8228009?postal_code=M2N5S2&item_id=1054143277",
       "badge": "Standard (90d low: $3.99/lb)"
     },
     {
@@ -264,7 +252,7 @@
       "price_per_lb": 24.99,
       "valid_to": "2026-12-25",
       "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8281485?postal_code=M1W2Z1&item_id=1061452040",
+      "url": "https://flipp.com/en-ca/flyer/8281485?postal_code=M2N5S2&item_id=1061452040",
       "badge": "Standard (90d low: $3.99/lb)"
     },
     {
@@ -276,7 +264,7 @@
       "price_per_lb": 25.99,
       "valid_to": "2027-01-01",
       "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8276566?postal_code=M1W2Z1&item_id=1060792498",
+      "url": "https://flipp.com/en-ca/flyer/8276566?postal_code=M2N5S2&item_id=1060792498",
       "badge": "Standard (90d low: $3.99/lb)"
     },
     {
@@ -288,7 +276,7 @@
       "price_per_lb": 28.0,
       "valid_to": "2026-12-25",
       "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8271344?postal_code=M1W2Z1&item_id=1060642201",
+      "url": "https://flipp.com/en-ca/flyer/8271344?postal_code=M2N5S2&item_id=1060642201",
       "badge": "Standard (90d low: $3.99/lb)"
     },
     {
@@ -300,7 +288,7 @@
       "price_per_lb": 31.99,
       "valid_to": "2026-12-25",
       "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8287861?postal_code=M1W2Z1&item_id=1062293919",
+      "url": "https://flipp.com/en-ca/flyer/8287861?postal_code=M2N5S2&item_id=1062293919",
       "badge": "Standard (90d low: $3.99/lb)"
     }
   ],
@@ -308,7 +296,7 @@
     {
       "date": "2026-12-20",
       "min_per_lb": 3.99,
-      "avg_per_lb": 16.97
+      "avg_per_lb": 16.79
     }
   ]
 }
