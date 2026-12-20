@@ -1,0 +1,289 @@
+{
+  "updated_at": "2026-12-20T04:55:32.882115+00:00",
+  "postal_code": "m1w 2z1",
+  "target_price": 10.99,
+  "deals": [
+    {
+      "source": "Weekly Flyer",
+      "store": "Sobeys",
+      "item": "Fresh Boneless Pork Loin Centre and Rib Combo Chops or Roasts",
+      "raw_price": 3.99,
+      "raw_unit": "/lb, ea",
+      "price_per_lb": 3.99,
+      "valid_to": "2026-12-25",
+      "image": "",
+      "badge": "\ud83d\udd25 ALL-TIME LOW"
+    },
+    {
+      "source": "Weekly Flyer",
+      "store": "Fortinos",
+      "item": "BONELESS PORK LOIN CENTER CUT OR RIB END ROAST",
+      "raw_price": 4.99,
+      "raw_unit": "lb $11.00/kg",
+      "price_per_lb": 4.99,
+      "valid_to": "2026-12-25",
+      "image": "",
+      "badge": "\ud83d\udd25 ALL-TIME LOW"
+    },
+    {
+      "source": "Weekly Flyer",
+      "store": "Real Canadian Superstore",
+      "item": "PORK RIB END ROAST",
+      "raw_price": 5.5,
+      "raw_unit": "lb $12.13/kg",
+      "price_per_lb": 5.5,
+      "valid_to": "2026-12-25",
+      "image": "",
+      "badge": "\ud83d\udd25 ALL-TIME LOW"
+    },
+    {
+      "source": "Weekly Flyer",
+      "store": "Zehrs",
+      "item": "CAP OFF BEEF RIB ROAST",
+      "raw_price": 8.88,
+      "raw_unit": "lb $19.58/kg",
+      "price_per_lb": 8.88,
+      "valid_to": "2026-12-25",
+      "image": "",
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $16.83/lb)"
+    },
+    {
+      "source": "Weekly Flyer",
+      "store": "Real Canadian Superstore",
+      "item": "BEEF RIB ROAST BONELESS",
+      "raw_price": 9.88,
+      "raw_unit": "lb $21.78/kg",
+      "price_per_lb": 9.88,
+      "valid_to": "2026-12-25",
+      "image": "",
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.55/lb)"
+    },
+    {
+      "source": "Weekly Flyer",
+      "store": "Sobeys",
+      "item": "Fresh Boneless Rib Premium Oven Roast or Family Size Grilling Steaks",
+      "raw_price": 10.77,
+      "raw_unit": "/lb",
+      "price_per_lb": 10.77,
+      "valid_to": "2026-12-25",
+      "image": "",
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $16.85/lb)"
+    },
+    {
+      "source": "Weekly Flyer",
+      "store": "Metro",
+      "item": "RED GRILL PRIME RIB ROAST CHEF STYLE OR RIB STEAK VALUE PACK",
+      "raw_price": 10.88,
+      "raw_unit": "/lb",
+      "price_per_lb": 10.88,
+      "valid_to": "2026-12-26",
+      "image": "",
+      "badge": "\ud83d\udd25 ALL-TIME LOW"
+    },
+    {
+      "source": "Weekly Flyer",
+      "store": "Metro",
+      "item": "EASY CARVE PRIME RIB ROAST",
+      "raw_price": 11.88,
+      "raw_unit": "/lb",
+      "price_per_lb": 11.88,
+      "valid_to": "2026-12-26",
+      "image": "",
+      "badge": "\ud83d\udd25 ALL-TIME LOW"
+    },
+    {
+      "source": "Weekly Flyer",
+      "store": "Fortinos",
+      "item": "PRIME RIB ROAST",
+      "raw_price": 13.99,
+      "raw_unit": "lb $30.84/kg",
+      "price_per_lb": 13.99,
+      "valid_to": "2026-12-25",
+      "image": "",
+      "badge": "\ud83d\udd25 ALL-TIME LOW"
+    },
+    {
+      "source": "Weekly Flyer",
+      "store": "Sal's Grocery",
+      "item": "RIB EYE ROAST & STEAK",
+      "raw_price": 14.49,
+      "raw_unit": "/lb",
+      "price_per_lb": 14.49,
+      "valid_to": "2026-12-25",
+      "image": "",
+      "badge": "Standard (90d low: $3.99/lb)"
+    },
+    {
+      "source": "Weekly Flyer",
+      "store": "T&T Supermarket",
+      "item": "Roasted Lamb Ribs with Cumin",
+      "raw_price": 14.49,
+      "raw_unit": "/lb",
+      "price_per_lb": 14.49,
+      "valid_to": "2026-12-25",
+      "image": "",
+      "badge": "Standard (90d low: $3.99/lb)"
+    },
+    {
+      "source": "Weekly Flyer",
+      "store": "Farm Boy",
+      "item": "Boneless Rib Roast",
+      "raw_price": 18.99,
+      "raw_unit": "/lb",
+      "price_per_lb": 18.99,
+      "valid_to": "2026-12-25",
+      "image": "",
+      "badge": "Standard (90d low: $4.99/lb)"
+    },
+    {
+      "source": "Weekly Flyer",
+      "store": "Longos",
+      "item": "Cut from Canada AAA Grade Longo's Certified Angus Beef Prime Rib Roast",
+      "raw_price": 19.99,
+      "raw_unit": "/LB",
+      "price_per_lb": 19.99,
+      "valid_to": "2026-12-25",
+      "image": "",
+      "badge": "Standard (90d low: $13.99/lb)"
+    },
+    {
+      "source": "Weekly Flyer",
+      "store": "Fortinos",
+      "item": "PRIME RIB ROAST",
+      "raw_price": 19.99,
+      "raw_unit": "lb $44.07/kg",
+      "price_per_lb": 19.99,
+      "valid_to": "2026-12-25",
+      "image": "",
+      "badge": "Standard (90d low: $11.88/lb)"
+    },
+    {
+      "source": "Weekly Flyer",
+      "store": "Loblaws",
+      "item": "PC\u00ae CERTIFIED ANGUS BEEF CAP OFF RIB ROAST",
+      "raw_price": 19.99,
+      "raw_unit": "lb $44.07/kg",
+      "price_per_lb": 19.99,
+      "valid_to": "2026-12-25",
+      "image": "",
+      "badge": "Standard (90d low: $3.99/lb)"
+    },
+    {
+      "source": "Weekly Flyer",
+      "store": "Valu-Mart",
+      "item": "PC\u00ae CERTIFIED ANGUS BEEF CAP OFF RIB ROAST",
+      "raw_price": 19.99,
+      "raw_unit": "lb",
+      "price_per_lb": 19.99,
+      "valid_to": "2026-12-25",
+      "image": "",
+      "badge": "Standard (90d low: $3.99/lb)"
+    },
+    {
+      "source": "Weekly Flyer",
+      "store": "Independent City Market",
+      "item": "PC\u00ae CERTIFIED ANGUS BEEF CAP OFF RIB ROAST",
+      "raw_price": 19.99,
+      "raw_unit": "lb $44.07/kg",
+      "price_per_lb": 19.99,
+      "valid_to": "2026-12-25",
+      "image": "",
+      "badge": "Standard (90d low: $3.99/lb)"
+    },
+    {
+      "source": "Weekly Flyer",
+      "store": "Zehrs",
+      "item": "PC\u00ae CERTIFIED ANGUS BEEF CAP OFF BEEF RIB ROAST",
+      "raw_price": 19.99,
+      "raw_unit": "lb $44.07/kg",
+      "price_per_lb": 19.99,
+      "valid_to": "2026-12-25",
+      "image": "",
+      "badge": "Standard (90d low: $3.99/lb)"
+    },
+    {
+      "source": "Weekly Flyer",
+      "store": "Your Independent Grocer",
+      "item": "PC\u00ae CERTIFIED ANGUS BEEF CAP OFF RIB ROAST",
+      "raw_price": 19.99,
+      "raw_unit": "lb $44.06/kg",
+      "price_per_lb": 19.99,
+      "valid_to": "2026-12-25",
+      "image": "",
+      "badge": "Standard (90d low: $3.99/lb)"
+    },
+    {
+      "source": "Weekly Flyer",
+      "store": "Highland Farms",
+      "item": "Fresh Beef Capless Prime Rib Roast",
+      "raw_price": 21.99,
+      "raw_unit": "/lb 48.48/kg",
+      "price_per_lb": 21.99,
+      "valid_to": "2026-12-25",
+      "image": "",
+      "badge": "\ud83d\udd25 ALL-TIME LOW"
+    },
+    {
+      "source": "Weekly Flyer",
+      "store": "TA Appliances",
+      "item": "RIB RACK & ROAST SUPPORT",
+      "raw_price": 49.99,
+      "raw_unit": null,
+      "price_per_lb": 22.68,
+      "valid_to": "2026-12-25",
+      "image": "",
+      "badge": "Standard (90d low: $3.99/lb)"
+    },
+    {
+      "source": "Weekly Flyer",
+      "store": "Sobeys",
+      "item": "Fresh Capless Prime Rib Premium Oven Roast or Family Size Grilling Steaks",
+      "raw_price": 24.99,
+      "raw_unit": "/lb",
+      "price_per_lb": 24.99,
+      "valid_to": "2026-12-25",
+      "image": "",
+      "badge": "Standard (90d low: $11.88/lb)"
+    },
+    {
+      "source": "Weekly Flyer",
+      "store": "Greco's Fresh Market ",
+      "item": "Fresh, Prime Grade Prime Rib Roast",
+      "raw_price": 25.99,
+      "raw_unit": "/lb",
+      "price_per_lb": 25.99,
+      "valid_to": "2027-01-01",
+      "image": "",
+      "badge": "Standard (90d low: $11.88/lb)"
+    },
+    {
+      "source": "Weekly Flyer",
+      "store": "Sobeys",
+      "item": "Prime Rib Roast",
+      "raw_price": 28.0,
+      "raw_unit": "/lb",
+      "price_per_lb": 28.0,
+      "valid_to": "2026-12-25",
+      "image": "",
+      "badge": "Standard (90d low: $11.88/lb)"
+    },
+    {
+      "source": "Weekly Flyer",
+      "store": "Fiesta Farms",
+      "item": "PEI AAA RIB ROAST",
+      "raw_price": 31.99,
+      "raw_unit": "LB",
+      "price_per_lb": 31.99,
+      "valid_to": "2026-12-25",
+      "image": "",
+      "badge": "Standard (90d low: $3.99/lb)"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-20",
+      "min_per_lb": 3.99,
+      "avg_per_lb": 16.97
+    }
+  ]
+}
