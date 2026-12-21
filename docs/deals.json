@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T20:23:21.088379+00:00",
+  "updated_at": "2026-12-21T13:50:38.887159+00:00",
   "postal_code": "M2N 5S2",
   "target_price": 10.99,
   "deals": [
@@ -25,7 +25,7 @@
       "valid_to": "2026-12-25",
       "image": "",
       "url": "https://flipp.com/en-ca/flyer/8278452?postal_code=M2N5S2&item_id=1061082575",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $16.79/lb)"
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $16.76/lb)"
     },
     {
       "source": "Weekly Flyer",
@@ -37,7 +37,7 @@
       "valid_to": "2026-12-25",
       "image": "",
       "url": "https://flipp.com/en-ca/flyer/8277840?postal_code=M2N5S2&item_id=1060985332",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $16.79/lb)"
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.20/lb)"
     },
     {
       "source": "Weekly Flyer",
@@ -49,7 +49,7 @@
       "valid_to": "2026-12-25",
       "image": "",
       "url": "https://flipp.com/en-ca/flyer/8277840?postal_code=M2N5S2&item_id=1062417736",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $16.79/lb)"
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.06/lb)"
     },
     {
       "source": "Weekly Flyer",
@@ -61,7 +61,7 @@
       "valid_to": "2026-12-25",
       "image": "",
       "url": "https://flipp.com/en-ca/flyer/8268545?postal_code=M2N5S2&item_id=1060586836",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $16.79/lb)"
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $16.86/lb)"
     },
     {
       "source": "Weekly Flyer",
@@ -73,7 +73,7 @@
       "valid_to": "2026-12-26",
       "image": "",
       "url": "https://flipp.com/en-ca/flyer/8279490?postal_code=M2N5S2&item_id=1061243477",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $16.79/lb)"
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.30/lb)"
     },
     {
       "source": "Weekly Flyer",
@@ -85,7 +85,7 @@
       "valid_to": "2026-12-26",
       "image": "",
       "url": "https://flipp.com/en-ca/flyer/8279490?postal_code=M2N5S2&item_id=1061249879",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $16.79/lb)"
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $16.82/lb)"
     },
     {
       "source": "Weekly Flyer",
@@ -97,7 +97,7 @@
       "valid_to": "2026-12-25",
       "image": "",
       "url": "https://flipp.com/en-ca/flyer/8287309?postal_code=M2N5S2&item_id=1062204753",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $16.79/lb)"
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $16.36/lb)"
     },
     {
       "source": "Weekly Flyer",
@@ -109,7 +109,7 @@
       "valid_to": "2026-12-25",
       "image": "",
       "url": "https://flipp.com/en-ca/flyer/8278452?postal_code=M2N5S2&item_id=1061088479",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $16.79/lb)"
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $16.69/lb)"
     },
     {
       "source": "Weekly Flyer",
@@ -173,18 +173,6 @@
     },
     {
       "source": "Weekly Flyer",
-      "store": "Loblaws",
-      "item": "PC\u00ae CERTIFIED ANGUS BEEF CAP OFF RIB ROAST",
-      "raw_price": 19.99,
-      "raw_unit": "lb $44.07/kg",
-      "price_per_lb": 19.99,
-      "valid_to": "2026-12-25",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8278256?postal_code=M2N5S2&item_id=1060991047",
-      "badge": "Standard (90d low: $3.99/lb)"
-    },
-    {
-      "source": "Weekly Flyer",
       "store": "Valu-Mart",
       "item": "PC\u00ae CERTIFIED ANGUS BEEF CAP OFF RIB ROAST",
       "raw_price": 19.99,
@@ -205,6 +193,18 @@
       "valid_to": "2026-12-25",
       "image": "",
       "url": "https://flipp.com/en-ca/flyer/8269483?postal_code=M2N5S2&item_id=1060439428",
+      "badge": "Standard (90d low: $3.99/lb)"
+    },
+    {
+      "source": "Weekly Flyer",
+      "store": "Loblaws",
+      "item": "PC\u00ae CERTIFIED ANGUS BEEF CAP OFF RIB ROAST",
+      "raw_price": 19.99,
+      "raw_unit": "lb $44.07/kg",
+      "price_per_lb": 19.99,
+      "valid_to": "2026-12-25",
+      "image": "",
+      "url": "https://flipp.com/en-ca/flyer/8278256?postal_code=M2N5S2&item_id=1060991047",
       "badge": "Standard (90d low: $3.99/lb)"
     },
     {
@@ -297,6 +297,11 @@
       "date": "2026-12-20",
       "min_per_lb": 3.99,
       "avg_per_lb": 16.79
+    },
+    {
+      "date": "2026-12-21",
+      "min_per_lb": 3.99,
+      "avg_per_lb": 17.08
     }
   ]
 }
