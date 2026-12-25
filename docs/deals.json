@@ -1,68 +1,8 @@
 {
-  "updated_at": "2026-12-24T13:47:26.368349+00:00",
+  "updated_at": "2026-12-25T13:42:55.074279+00:00",
   "postal_code": "M2N 5S2",
   "target_price": 10.99,
   "deals": [
-    {
-      "source": "Weekly Flyer",
-      "store": "Sobeys",
-      "item": "Fresh Boneless Pork Loin Centre and Rib Combo Chops or Roasts",
-      "raw_price": 3.99,
-      "raw_unit": "/lb, ea",
-      "price_per_lb": 3.99,
-      "valid_to": "2026-12-25",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8281485?postal_code=M2N5S2&item_id=1061451703",
-      "badge": "\ud83d\udd25 ALL-TIME LOW"
-    },
-    {
-      "source": "Weekly Flyer",
-      "store": "Fortinos",
-      "item": "BONELESS PORK LOIN CENTER CUT OR RIB END ROAST",
-      "raw_price": 4.99,
-      "raw_unit": "lb $11.00/kg",
-      "price_per_lb": 4.99,
-      "valid_to": "2026-12-25",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8278452?postal_code=M2N5S2&item_id=1061082575",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.15/lb)"
-    },
-    {
-      "source": "Weekly Flyer",
-      "store": "Real Canadian Superstore",
-      "item": "PORK RIB END ROAST",
-      "raw_price": 5.5,
-      "raw_unit": "lb $12.13/kg",
-      "price_per_lb": 5.5,
-      "valid_to": "2026-12-25",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8277840?postal_code=M2N5S2&item_id=1060985332",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.17/lb)"
-    },
-    {
-      "source": "Weekly Flyer",
-      "store": "Real Canadian Superstore",
-      "item": "BEEF RIB ROAST BONELESS",
-      "raw_price": 9.88,
-      "raw_unit": "lb $21.78/kg",
-      "price_per_lb": 9.88,
-      "valid_to": "2026-12-25",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8277840?postal_code=M2N5S2&item_id=1062417736",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.26/lb)"
-    },
-    {
-      "source": "Weekly Flyer",
-      "store": "Sobeys",
-      "item": "Fresh Boneless Rib Premium Oven Roast or Family Size Grilling Steaks",
-      "raw_price": 10.77,
-      "raw_unit": "/lb",
-      "price_per_lb": 10.77,
-      "valid_to": "2026-12-25",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8281485?postal_code=M2N5S2&item_id=1061451726",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.09/lb)"
-    },
     {
       "source": "Weekly Flyer",
       "store": "Metro",
@@ -73,7 +13,7 @@
       "valid_to": "2026-12-26",
       "image": "",
       "url": "https://flipp.com/en-ca/flyer/8279490?postal_code=M2N5S2&item_id=1061243477",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.25/lb)"
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.10/lb)"
     },
     {
       "source": "Weekly Flyer",
@@ -85,19 +25,19 @@
       "valid_to": "2026-12-26",
       "image": "",
       "url": "https://flipp.com/en-ca/flyer/8279490?postal_code=M2N5S2&item_id=1061249879",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.00/lb)"
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.06/lb)"
     },
     {
       "source": "Weekly Flyer",
-      "store": "Yuan Ming Supermarket",
-      "item": "Fresh Bone-in Beef Rib Roast Steak",
-      "raw_price": 11.99,
-      "raw_unit": "lb",
-      "price_per_lb": 11.99,
-      "valid_to": "2026-12-25",
+      "store": "Metro",
+      "item": "BONELESS RIB STEAK OR STRIP LOIN STEAK VALUE PACK OR ROAST",
+      "raw_price": 12.88,
+      "raw_unit": "/lb",
+      "price_per_lb": 12.88,
+      "valid_to": "2027-01-02",
       "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8287309?postal_code=M2N5S2&item_id=1062204753",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.03/lb)"
+      "url": "https://flipp.com/en-ca/flyer/8289195?postal_code=M2N5S2&item_id=1062508943",
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.19/lb)"
     },
     {
       "source": "Weekly Flyer",
@@ -109,31 +49,7 @@
       "valid_to": "2027-01-01",
       "image": "",
       "url": "https://flipp.com/en-ca/flyer/8291557?postal_code=M2N5S2&item_id=1062794913",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.07/lb)"
-    },
-    {
-      "source": "Weekly Flyer",
-      "store": "Fortinos",
-      "item": "PRIME RIB ROAST",
-      "raw_price": 13.99,
-      "raw_unit": "lb $30.84/kg",
-      "price_per_lb": 13.99,
-      "valid_to": "2026-12-25",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8278452?postal_code=M2N5S2&item_id=1061088479",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $16.97/lb)"
-    },
-    {
-      "source": "Weekly Flyer",
-      "store": "T&T Supermarket",
-      "item": "Roasted Lamb Ribs with Cumin",
-      "raw_price": 14.49,
-      "raw_unit": "/lb",
-      "price_per_lb": 14.49,
-      "valid_to": "2026-12-25",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8285606?postal_code=M2N5S2&item_id=1062011993",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.13/lb)"
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.16/lb)"
     },
     {
       "source": "Weekly Flyer",
@@ -154,117 +70,9 @@
       "raw_price": 18.99,
       "raw_unit": "/lb",
       "price_per_lb": 18.99,
-      "valid_to": "2026-12-25",
+      "valid_to": "2027-01-01",
       "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8281204?postal_code=M2N5S2&item_id=1061438593",
-      "badge": "Standard (90d low: $3.99/lb)"
-    },
-    {
-      "source": "Weekly Flyer",
-      "store": "Longos",
-      "item": "Cut from Canada AAA Grade Longo's Certified Angus Beef Prime Rib Roast",
-      "raw_price": 19.99,
-      "raw_unit": "/LB",
-      "price_per_lb": 19.99,
-      "valid_to": "2026-12-25",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8267787?postal_code=M2N5S2&item_id=1060397008",
-      "badge": "Standard (90d low: $3.99/lb)"
-    },
-    {
-      "source": "Weekly Flyer",
-      "store": "Fortinos",
-      "item": "PRIME RIB ROAST",
-      "raw_price": 19.99,
-      "raw_unit": "lb $44.07/kg",
-      "price_per_lb": 19.99,
-      "valid_to": "2026-12-25",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8278452?postal_code=M2N5S2&item_id=1061082546",
-      "badge": "Standard (90d low: $3.99/lb)"
-    },
-    {
-      "source": "Weekly Flyer",
-      "store": "Independent City Market",
-      "item": "PC\u00ae CERTIFIED ANGUS BEEF CAP OFF RIB ROAST",
-      "raw_price": 19.99,
-      "raw_unit": "lb $44.07/kg",
-      "price_per_lb": 19.99,
-      "valid_to": "2026-12-25",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8269483?postal_code=M2N5S2&item_id=1060439428",
-      "badge": "Standard (90d low: $3.99/lb)"
-    },
-    {
-      "source": "Weekly Flyer",
-      "store": "Valu-Mart",
-      "item": "PC\u00ae CERTIFIED ANGUS BEEF CAP OFF RIB ROAST",
-      "raw_price": 19.99,
-      "raw_unit": "lb",
-      "price_per_lb": 19.99,
-      "valid_to": "2026-12-25",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8269485?postal_code=M2N5S2&item_id=1060439897",
-      "badge": "Standard (90d low: $3.99/lb)"
-    },
-    {
-      "source": "Weekly Flyer",
-      "store": "Loblaws",
-      "item": "PC\u00ae CERTIFIED ANGUS BEEF CAP OFF RIB ROAST",
-      "raw_price": 19.99,
-      "raw_unit": "lb $44.07/kg",
-      "price_per_lb": 19.99,
-      "valid_to": "2026-12-25",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8278256?postal_code=M2N5S2&item_id=1060991047",
-      "badge": "Standard (90d low: $3.99/lb)"
-    },
-    {
-      "source": "Weekly Flyer",
-      "store": "Your Independent Grocer",
-      "item": "PC\u00ae CERTIFIED ANGUS BEEF CAP OFF RIB ROAST",
-      "raw_price": 19.99,
-      "raw_unit": "lb $44.06/kg",
-      "price_per_lb": 19.99,
-      "valid_to": "2026-12-25",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8278171?postal_code=M2N5S2&item_id=1061015085",
-      "badge": "Standard (90d low: $3.99/lb)"
-    },
-    {
-      "source": "Weekly Flyer",
-      "store": "Highland Farms",
-      "item": "Fresh Beef Capless Prime Rib Roast",
-      "raw_price": 21.99,
-      "raw_unit": "/lb 48.48/kg",
-      "price_per_lb": 21.99,
-      "valid_to": "2026-12-25",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8267639?postal_code=M2N5S2&item_id=1060187694",
-      "badge": "Standard (90d low: $3.99/lb)"
-    },
-    {
-      "source": "Weekly Flyer",
-      "store": "TA Appliances",
-      "item": "RIB RACK & ROAST SUPPORT",
-      "raw_price": 49.99,
-      "raw_unit": null,
-      "price_per_lb": 22.68,
-      "valid_to": "2026-12-25",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8228009?postal_code=M2N5S2&item_id=1054143277",
-      "badge": "Standard (90d low: $3.99/lb)"
-    },
-    {
-      "source": "Weekly Flyer",
-      "store": "Sobeys",
-      "item": "Fresh Capless Prime Rib Premium Oven Roast or Family Size Grilling Steaks",
-      "raw_price": 24.99,
-      "raw_unit": "/lb",
-      "price_per_lb": 24.99,
-      "valid_to": "2026-12-25",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8281485?postal_code=M2N5S2&item_id=1061452040",
+      "url": "https://flipp.com/en-ca/flyer/8289136?postal_code=M2N5S2&item_id=1062557688",
       "badge": "Standard (90d low: $3.99/lb)"
     },
     {
@@ -288,19 +96,7 @@
       "price_per_lb": 26.99,
       "valid_to": "2026-12-31",
       "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8296556?postal_code=M2N5S2&item_id=1063418686",
-      "badge": "Standard (90d low: $3.99/lb)"
-    },
-    {
-      "source": "Weekly Flyer",
-      "store": "Sobeys",
-      "item": "Prime Rib Roast",
-      "raw_price": 28.0,
-      "raw_unit": "/lb",
-      "price_per_lb": 28.0,
-      "valid_to": "2026-12-25",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8271344?postal_code=M2N5S2&item_id=1060642201",
+      "url": "https://flipp.com/en-ca/flyer/8296556?postal_code=M2N5S2&item_id=1063418658",
       "badge": "Standard (90d low: $3.99/lb)"
     },
     {
@@ -313,18 +109,6 @@
       "valid_to": "2027-01-01",
       "image": "",
       "url": "https://flipp.com/en-ca/flyer/8285289?postal_code=M2N5S2&item_id=1061999295",
-      "badge": "Standard (90d low: $3.99/lb)"
-    },
-    {
-      "source": "Weekly Flyer",
-      "store": "Fiesta Farms",
-      "item": "PEI AAA RIB ROAST",
-      "raw_price": 31.99,
-      "raw_unit": "LB",
-      "price_per_lb": 31.99,
-      "valid_to": "2026-12-25",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8287861?postal_code=M2N5S2&item_id=1062293919",
       "badge": "Standard (90d low: $3.99/lb)"
     }
   ],
@@ -353,6 +137,11 @@
       "date": "2026-12-24",
       "min_per_lb": 3.99,
       "avg_per_lb": 17.7
+    },
+    {
+      "date": "2026-12-25",
+      "min_per_lb": 10.88,
+      "avg_per_lb": 18.4
     }
   ]
 }
