@@ -1,32 +1,8 @@
 {
-  "updated_at": "2026-12-25T13:42:55.074279+00:00",
+  "updated_at": "2026-12-26T13:34:50.741955+00:00",
   "postal_code": "M2N 5S2",
   "target_price": 10.99,
   "deals": [
-    {
-      "source": "Weekly Flyer",
-      "store": "Metro",
-      "item": "RED GRILL PRIME RIB ROAST CHEF STYLE OR RIB STEAK VALUE PACK",
-      "raw_price": 10.88,
-      "raw_unit": "/lb",
-      "price_per_lb": 10.88,
-      "valid_to": "2026-12-26",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8279490?postal_code=M2N5S2&item_id=1061243477",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.10/lb)"
-    },
-    {
-      "source": "Weekly Flyer",
-      "store": "Metro",
-      "item": "EASY CARVE PRIME RIB ROAST",
-      "raw_price": 11.88,
-      "raw_unit": "/lb",
-      "price_per_lb": 11.88,
-      "valid_to": "2026-12-26",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8279490?postal_code=M2N5S2&item_id=1061249879",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.06/lb)"
-    },
     {
       "source": "Weekly Flyer",
       "store": "Metro",
@@ -37,7 +13,7 @@
       "valid_to": "2027-01-02",
       "image": "",
       "url": "https://flipp.com/en-ca/flyer/8289195?postal_code=M2N5S2&item_id=1062508943",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.19/lb)"
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.42/lb)"
     },
     {
       "source": "Weekly Flyer",
@@ -49,7 +25,7 @@
       "valid_to": "2027-01-01",
       "image": "",
       "url": "https://flipp.com/en-ca/flyer/8291557?postal_code=M2N5S2&item_id=1062794913",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.16/lb)"
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.39/lb)"
     },
     {
       "source": "Weekly Flyer",
@@ -142,6 +118,11 @@
       "date": "2026-12-25",
       "min_per_lb": 10.88,
       "avg_per_lb": 18.4
+    },
+    {
+      "date": "2026-12-26",
+      "min_per_lb": 12.88,
+      "avg_per_lb": 20.4
     }
   ]
 }
