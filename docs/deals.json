@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T13:52:40.569471+00:00",
+  "updated_at": "2026-12-29T13:49:45.673357+00:00",
   "postal_code": "M2N 5S2",
   "target_price": 10.99,
   "deals": [
@@ -13,7 +13,7 @@
       "valid_to": "2027-01-04",
       "image": "",
       "url": "https://flipp.com/en-ca/flyer/8299693?postal_code=M2N5S2&item_id=1063834183",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.60/lb)"
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.68/lb)"
     },
     {
       "source": "Weekly Flyer",
@@ -25,7 +25,7 @@
       "valid_to": "2027-01-02",
       "image": "",
       "url": "https://flipp.com/en-ca/flyer/8289195?postal_code=M2N5S2&item_id=1062508943",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.61/lb)"
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.68/lb)"
     },
     {
       "source": "Weekly Flyer",
@@ -37,7 +37,7 @@
       "valid_to": "2027-01-01",
       "image": "",
       "url": "https://flipp.com/en-ca/flyer/8291557?postal_code=M2N5S2&item_id=1062794913",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.64/lb)"
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.71/lb)"
     },
     {
       "source": "Weekly Flyer",
@@ -84,7 +84,7 @@
       "price_per_lb": 26.99,
       "valid_to": "2026-12-31",
       "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8296556?postal_code=M2N5S2&item_id=1063418686",
+      "url": "https://flipp.com/en-ca/flyer/8296556?postal_code=M2N5S2&item_id=1063418658",
       "badge": "Standard (90d low: $3.99/lb)"
     },
     {
@@ -143,6 +143,11 @@
     },
     {
       "date": "2026-12-28",
+      "min_per_lb": 9.99,
+      "avg_per_lb": 19.1
+    },
+    {
+      "date": "2026-12-29",
       "min_per_lb": 9.99,
       "avg_per_lb": 19.1
     }
