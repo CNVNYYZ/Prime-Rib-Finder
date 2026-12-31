@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-30T13:47:16.313609+00:00",
+  "updated_at": "2026-12-31T13:49:53.462474+00:00",
   "postal_code": "M2N 5S2",
   "target_price": 10.99,
   "deals": [
+    {
+      "source": "Weekly Flyer",
+      "store": "Sobeys",
+      "item": "COMPLIMENTS AIR-CHILLED Chicken Leg Quarters or Fresh Whole Chicken or Fresh Boneless Pork Loin Centre and Rib Combo Chops or Roasts",
+      "raw_price": 4.0,
+      "raw_unit": "/lb",
+      "price_per_lb": 4.0,
+      "valid_to": "2027-01-07",
+      "image": "",
+      "url": "https://flipp.com/en-ca/flyer/8300496?postal_code=M2N5S2&item_id=1063919633",
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.76/lb)"
+    },
+    {
+      "source": "Weekly Flyer",
+      "store": "Sobeys",
+      "item": "COMPLIMENTS Chicken Leg Quarters or Fresh Whole Chicken or Fresh Boneless Pork Loin Centre and Rib Combo Chops or Roasts",
+      "raw_price": 4.0,
+      "raw_unit": "/lb",
+      "price_per_lb": 4.0,
+      "valid_to": "2027-01-07",
+      "image": "",
+      "url": "https://flipp.com/en-ca/flyer/8294928?postal_code=M2N5S2&item_id=1063277921",
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.68/lb)"
+    },
     {
       "source": "Weekly Flyer",
       "store": "Lady York Foods",
@@ -13,7 +37,7 @@
       "valid_to": "2027-01-04",
       "image": "",
       "url": "https://flipp.com/en-ca/flyer/8299693?postal_code=M2N5S2&item_id=1063834183",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.75/lb)"
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.64/lb)"
     },
     {
       "source": "Weekly Flyer",
@@ -25,7 +49,7 @@
       "valid_to": "2027-01-02",
       "image": "",
       "url": "https://flipp.com/en-ca/flyer/8289195?postal_code=M2N5S2&item_id=1062508943",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.75/lb)"
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.83/lb)"
     },
     {
       "source": "Weekly Flyer",
@@ -37,19 +61,7 @@
       "valid_to": "2027-01-01",
       "image": "",
       "url": "https://flipp.com/en-ca/flyer/8291557?postal_code=M2N5S2&item_id=1062794913",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.78/lb)"
-    },
-    {
-      "source": "Weekly Flyer",
-      "store": "Starsky",
-      "item": "Fresh Beef Prime Rib Roast",
-      "raw_price": 16.99,
-      "raw_unit": "lb",
-      "price_per_lb": 16.99,
-      "valid_to": "2026-12-31",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8283014?postal_code=M2N5S2&item_id=1061704146",
-      "badge": "Standard (90d low: $3.99/lb)"
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.61/lb)"
     },
     {
       "source": "Weekly Flyer",
@@ -73,18 +85,6 @@
       "valid_to": "2027-01-01",
       "image": "",
       "url": "https://flipp.com/en-ca/flyer/8276566?postal_code=M2N5S2&item_id=1060792498",
-      "badge": "Standard (90d low: $3.99/lb)"
-    },
-    {
-      "source": "Weekly Flyer",
-      "store": "Olive Branch",
-      "item": "RIB ROAST",
-      "raw_price": 26.99,
-      "raw_unit": "/LB",
-      "price_per_lb": 26.99,
-      "valid_to": "2026-12-31",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8296556?postal_code=M2N5S2&item_id=1063418658",
       "badge": "Standard (90d low: $3.99/lb)"
     },
     {
@@ -155,6 +155,11 @@
       "date": "2026-12-30",
       "min_per_lb": 9.99,
       "avg_per_lb": 19.1
+    },
+    {
+      "date": "2026-12-31",
+      "min_per_lb": 4.0,
+      "avg_per_lb": 14.61
     }
   ]
 }
