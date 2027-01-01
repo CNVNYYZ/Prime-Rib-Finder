@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-31T13:49:53.462474+00:00",
+  "updated_at": "2027-01-01T13:47:39.707050+00:00",
   "postal_code": "M2N 5S2",
   "target_price": 10.99,
   "deals": [
+    {
+      "source": "Weekly Flyer",
+      "store": "Metro",
+      "item": "PORK LOIN RIB OR SIRLOIN ROAST",
+      "raw_price": 3.99,
+      "raw_unit": "/lb",
+      "price_per_lb": 3.99,
+      "valid_to": "2027-01-07",
+      "image": "",
+      "url": "https://flipp.com/en-ca/flyer/8293368?postal_code=M2N5S2&item_id=1063071296",
+      "badge": "\ud83d\udd25 ALL-TIME LOW"
+    },
     {
       "source": "Weekly Flyer",
       "store": "Sobeys",
@@ -13,7 +25,7 @@
       "valid_to": "2027-01-07",
       "image": "",
       "url": "https://flipp.com/en-ca/flyer/8300496?postal_code=M2N5S2&item_id=1063919633",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.76/lb)"
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.44/lb)"
     },
     {
       "source": "Weekly Flyer",
@@ -25,7 +37,7 @@
       "valid_to": "2027-01-07",
       "image": "",
       "url": "https://flipp.com/en-ca/flyer/8294928?postal_code=M2N5S2&item_id=1063277921",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.68/lb)"
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.36/lb)"
     },
     {
       "source": "Weekly Flyer",
@@ -37,7 +49,7 @@
       "valid_to": "2027-01-04",
       "image": "",
       "url": "https://flipp.com/en-ca/flyer/8299693?postal_code=M2N5S2&item_id=1063834183",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.64/lb)"
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.32/lb)"
     },
     {
       "source": "Weekly Flyer",
@@ -49,55 +61,7 @@
       "valid_to": "2027-01-02",
       "image": "",
       "url": "https://flipp.com/en-ca/flyer/8289195?postal_code=M2N5S2&item_id=1062508943",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.83/lb)"
-    },
-    {
-      "source": "Weekly Flyer",
-      "store": "Sobeys",
-      "item": "Fresh Boneless Blade or Cross Rib Pot Roast or Family Size Simmering Steaks",
-      "raw_price": 12.99,
-      "raw_unit": "/lb",
-      "price_per_lb": 12.99,
-      "valid_to": "2027-01-01",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8291557?postal_code=M2N5S2&item_id=1062794913",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.61/lb)"
-    },
-    {
-      "source": "Weekly Flyer",
-      "store": "Farm Boy",
-      "item": "Boneless Rib Roast",
-      "raw_price": 18.99,
-      "raw_unit": "/lb",
-      "price_per_lb": 18.99,
-      "valid_to": "2027-01-01",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8289136?postal_code=M2N5S2&item_id=1062557688",
-      "badge": "Standard (90d low: $3.99/lb)"
-    },
-    {
-      "source": "Weekly Flyer",
-      "store": "Greco's Fresh Market ",
-      "item": "Fresh, Prime Grade Prime Rib Roast",
-      "raw_price": 25.99,
-      "raw_unit": "/lb",
-      "price_per_lb": 25.99,
-      "valid_to": "2027-01-01",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8276566?postal_code=M2N5S2&item_id=1060792498",
-      "badge": "Standard (90d low: $3.99/lb)"
-    },
-    {
-      "source": "Weekly Flyer",
-      "store": "Sobeys",
-      "item": "Kosher Meat Prime Rib Roast",
-      "raw_price": 28.0,
-      "raw_unit": "/",
-      "price_per_lb": 28.0,
-      "valid_to": "2027-01-01",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8285289?postal_code=M2N5S2&item_id=1061999295",
-      "badge": "Standard (90d low: $3.99/lb)"
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.58/lb)"
     }
   ],
   "history": [
@@ -160,6 +124,11 @@
       "date": "2026-12-31",
       "min_per_lb": 4.0,
       "avg_per_lb": 14.61
+    },
+    {
+      "date": "2027-01-01",
+      "min_per_lb": 3.99,
+      "avg_per_lb": 6.97
     }
   ]
 }
