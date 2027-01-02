@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T13:47:39.707050+00:00",
+  "updated_at": "2027-01-02T13:36:32.954176+00:00",
   "postal_code": "M2N 5S2",
   "target_price": 10.99,
   "deals": [
@@ -25,7 +25,7 @@
       "valid_to": "2027-01-07",
       "image": "",
       "url": "https://flipp.com/en-ca/flyer/8300496?postal_code=M2N5S2&item_id=1063919633",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.44/lb)"
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.25/lb)"
     },
     {
       "source": "Weekly Flyer",
@@ -37,7 +37,7 @@
       "valid_to": "2027-01-07",
       "image": "",
       "url": "https://flipp.com/en-ca/flyer/8294928?postal_code=M2N5S2&item_id=1063277921",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.36/lb)"
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.08/lb)"
     },
     {
       "source": "Weekly Flyer",
@@ -49,19 +49,7 @@
       "valid_to": "2027-01-04",
       "image": "",
       "url": "https://flipp.com/en-ca/flyer/8299693?postal_code=M2N5S2&item_id=1063834183",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.32/lb)"
-    },
-    {
-      "source": "Weekly Flyer",
-      "store": "Metro",
-      "item": "BONELESS RIB STEAK OR STRIP LOIN STEAK VALUE PACK OR ROAST",
-      "raw_price": 12.88,
-      "raw_unit": "/lb",
-      "price_per_lb": 12.88,
-      "valid_to": "2027-01-02",
-      "image": "",
-      "url": "https://flipp.com/en-ca/flyer/8289195?postal_code=M2N5S2&item_id=1062508943",
-      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.58/lb)"
+      "badge": "\ud83d\udcc9 GREAT DEAL (90d avg: $17.21/lb)"
     }
   ],
   "history": [
@@ -129,6 +117,11 @@
       "date": "2027-01-01",
       "min_per_lb": 3.99,
       "avg_per_lb": 6.97
+    },
+    {
+      "date": "2027-01-02",
+      "min_per_lb": 3.99,
+      "avg_per_lb": 5.5
     }
   ]
 }
